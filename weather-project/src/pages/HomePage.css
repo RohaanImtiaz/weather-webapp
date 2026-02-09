@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.home-main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.home-container {
+  background-color: #07429b;
+  width: 280px;
+  height: 350px;
+  border-radius: 20px;
+  padding: 24px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.home-location {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.home-temperature {
+  font-size: 64px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.home-temperature span {
+  font-size: 24px;
+}
+
+.home-weather-text {
+  font-size: 18px;
+  margin-top: 8px;
+}
+
+.home-weather-logo img {
+  width: 200px;
+}
+
+.home-weather-stats-container {
+  background-color: rgb(23, 83, 196);
+  border-radius: 14px;
+  width: 100%;
+  padding: 10px;
+  display: flex;
+  justify-content: space-around;
+  margin-top: auto;
+}
+
+.home-weather-stats {
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-value {
+  font-weight: bold;
+}
+
+.stat-label {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.home-weather-stat small {
+  font-size: 11px;
+  opacity: 0.8;
+}
